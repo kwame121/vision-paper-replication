@@ -1,0 +1,13 @@
+checkpoints/
+datasets/
+logs/
+cifar-100-python/
+*.log
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.webp
